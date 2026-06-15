@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #fdfbfb, #ebedee);
+}
+
+nav {
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    color: white;
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.hero {
+    height: 550px;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    max-width: 700px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+.hero button,
+.search-box button,
+.card button,
+.booking button {
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.search-box {
+    background: white;
+    width: 80%;
+    margin: -50px auto 40px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.search-box input,
+.search-box select {
+    padding: 12px;
+    width: 250px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+
+.events {
+    padding: 40px;
+    text-align: center;
+}
+
+.events h1,
+.booking h1,
+.admin h1 {
+    font-size: 38px;
+    margin-bottom: 30px;
+    color: #dd2476;
+}
+
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 330px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card span {
+    background: #ff512f;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #222;
+}
+
+.card p {
+    margin: 8px 0;
+    color: #555;
+}
+
+.card button {
+    margin-top: 15px;
+    width: 100%;
+}
+
+.booking {
+    padding: 50px;
+    text-align: center;
+    background: linear-gradient(120deg, #f093fb, #f5576c);
+}
+
+.booking h1 {
+    color: white;
+}
+
+.booking form {
+    background: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.booking input,
+.booking select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+}
+
+.booking button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.admin {
+    padding: 40px;
+    text-align: center;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.box {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    width: 230px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.box h2 {
+    font-size: 35px;
+}
+
+table {
+    width: 95%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+th {
+    background: #dd2476;
+    color: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background: #f8f8f8;
+}
